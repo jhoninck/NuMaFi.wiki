@@ -9,6 +9,7 @@ mogelijkheid om nieuwe centrales te bouwen op basis van bewezen technologieën d
 reeds vergund en operationeel waren. Hierbij ligt de focus op evolutie in plaats van disruptie:
 bestaande ontwerpen worden verbeterd waar nodig, met bijzondere aandacht voor veiligheid,
 efficiëntie en de structurele opname van kosten voor afvalbeheer en ontmanteling.
+
 Nieuwe reactortypes bevinden zich vandaag nog grotendeels in een onderzoeks- en
 ontwikkelingsfase. Hoewel deze technologieën op lange termijn potentieel bieden, is het op
 dit moment niet aangewezen om ze als basis te gebruiken voor grootschalige productie-uitrol
