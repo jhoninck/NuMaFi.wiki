@@ -28,6 +28,6 @@ Grafisch overzicht:
 
 [Samenvatting.](https://github.com/jhoninck/NuMaFi/wiki/Samenvatting)
 
-Besluit.
+[Besluit.](https://github.com/jhoninck/NuMaFi/wiki/Besluit)
 
 Executive summary. 
