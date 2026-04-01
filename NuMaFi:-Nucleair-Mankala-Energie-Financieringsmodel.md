@@ -8,6 +8,7 @@ zoals nucleaire energie nieuwe financieringsmodellen die niet alleen economisch,
 strategisch robuust zijn. Het waarborgen van langdurige energievoorziening tegen
 voorspelbare kosten is niet langer enkel een marktuitdaging, maar een fundamenteel
 onderdeel van economische stabiliteit en geopolitieke onafhankelijkheid.
+
 Dit voorstel introduceert een vernieuwd financieringsmodel gebaseerd op het Mankala-
 principe, waarbij participanten toegang krijgen tot elektriciteit aan (quasi) kostprijs in plaats
 van een klassiek financieel rendement. Hierdoor verschuift de focus van winstmaximalisatie
