@@ -76,7 +76,16 @@ Investeerder krijgt:
 * aandeel ↔ elektriciteit
 
 ### BANKEN (MARKET MAKING)
+Handelen in:
+*  participaties
+*  of contracten
+
+👉 Juridisch kader: MiFID II compliant
 
 ### SETTLEMENT ENTITY
+    * Verwerkt: energieprijsverschillen
+    * Verdeelt cashflows
+
+👉 Belangrijk: scheidt energie van investeerders
 
 ### FONDSEN (AFVAL + ONTMANTELING)
