@@ -99,6 +99,8 @@ Juridisch afgescheiden Gefinancierd via:
 # Waarom werkt dit in de Benelux ?
 
 ## Geen conflict met vennootschapsrecht
+👉 Geen: “voordeel aan aandeelhouder”
+👉 Wel: contractuele vergoeding
 ## Geen energieleverancier probleem
 * Investeerder: koopt GEEN elektriciteit
 * maar: krijgt financieel resultaat
