@@ -56,3 +56,13 @@ maar: contractuele rechten (PPA / CfD-achtig)
 👉 Standaard projectfinanciering → juridisch veilig
 
 ### ENERGIECONTRACT-LAAG (CRUCIAAL)
+* Gebruik:
+**PPA (Power Purchase Agreement) of:
+**CfD (Contract for Difference)
+
+👉 Werking:
+
+Investeerder krijgt:
+recht op prijsverschil
+Niet:
+fysieke stroom
