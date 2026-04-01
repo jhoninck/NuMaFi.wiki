@@ -100,6 +100,8 @@ Juridisch afgescheiden Gefinancierd via:
 
 ## Geen conflict met vennootschapsrecht
 ## Geen energieleverancier probleem
+* Investeerder: koopt GEEN elektriciteit
+* maar: krijgt financieel resultaat
 ## Compatibel met BE + NL
 * PPA/CfD structuren bestaan al
 * Projectfinanciering standaard
