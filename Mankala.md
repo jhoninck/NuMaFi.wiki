@@ -95,3 +95,18 @@ Juridisch afgescheiden Gefinancierd via:
 * verplichte bijdragen
 
 👉 Dit is essentieel voor regulatoren
+
+# Waarom werkt dit in de Benelux ?
+
+## Geen conflict met vennootschapsrecht
+## Geen energieleverancier probleem
+## Compatibel met BE + NL
+## GSMA/AFM compliancy mogelijk
+* prospectus
+* gereguleerde product
+# Hoe goedkope energie behouden ?
+👉 Dit is de slimme truc:
+
+In plaats van: goedkope elektriciteit leveren
+
+Doe je:prijsafdekking (hedging)
