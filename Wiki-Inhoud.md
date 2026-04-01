@@ -10,7 +10,7 @@
 
 Grafisch overzicht: 
 
-[Kernpartners] (https://github.com/jhoninck/NuMaFi/wiki/Kernpartners)
+[Kernpartners](https://github.com/jhoninck/NuMaFi/wiki/Kernpartners)
 
 Kernmiddelen. 
 
