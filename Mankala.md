@@ -1,0 +1,29 @@
+# Wat is Mankala financiering ?
+
+Mankala-financiering is een model waarbij investeerders deelnemen in een energieproductie-
+installatie zonder dat het doel maximale winst is. In plaats daarvan krijgen de deelnemers
+recht op een proportioneel deel van de geproduceerde elektriciteit tegen kostprijs.
+Dit betekent dat de waarde voor de deelnemer niet primair zit in dividenden, maar in toegang
+tot energie tegen een lagere en stabielere prijs dan de markt. Het model wordt typisch gebruikt
+voor kapitaalintensieve energieprojecten waarbij langetermijnzekerheid en kostenbeheersing
+centraal staan.
+
+# Mankala in Finland ?
+
+In Finland is het Mankala-model een gevestigde en juridisch erkende structuur voor energie-
+investeringen. Bedrijven en organisaties bundelen hun middelen in een gezamenlijk
+energieproject en ontvangen in ruil elektriciteit in verhouding tot hun aandeel.
+Mankala in het Nucleaire Finland ?
+
+# Mankala in het Nucleaire Finland ?
+
+Het Mankala-model wordt in Finland ook toegepast in de nucleaire sector, waar het een
+cruciale rol speelt in de financiering van kerncentrales. Bekende projecten zoals Olkiluoto
+zijn (gedeeltelijk) gebaseerd op deze structuur.
+
+Binnen deze context nemen industriële spelers en energiebedrijven deel als aandeelhouder en
+ontvangen zij elektriciteit tegen kostprijs, in verhouding tot hun participatie. Dit maakt het
+mogelijk om de extreem hoge investeringskosten van nucleaire projecten te spreiden en
+tegelijkertijd langdurige energiezekerheid te garanderen.
+Het model ondersteunt daarmee niet alleen economische efficiëntie, maar ook strategische
+energieonafhankelijkheid en stabiliteit binnen de Finse energievoorziening.
