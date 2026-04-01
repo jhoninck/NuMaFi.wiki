@@ -24,7 +24,7 @@ Grafisch overzicht:
 
 [Klantsegmenten.](https://github.com/jhoninck/NuMaFi/wiki/Klantsegmenten.)
 
-Inkomstenstromen. 
+[Inkomstenstromen.](https://github.com/jhoninck/NuMaFi/wiki/Inkomstenstromen) 
 
 Samenvatting. 
 
