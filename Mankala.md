@@ -66,6 +66,14 @@ Investeerder krijgt:
 * Niet: fysieke stroom
 
 ### INVESTERINGSVEHIKEL
+* Coöperatie of fonds (BE + NL mogelijk)
+* Verzamelt kapitaal van:
+    retail
+    institutioneel
+
+👉 Dit vermijdt directe link:
+
+* aandeel ↔ elektriciteit
 
 ### BANKEN (MARKET MAKING)
 
