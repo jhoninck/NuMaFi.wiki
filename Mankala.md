@@ -89,3 +89,9 @@ Handelen in:
 👉 Belangrijk: scheidt energie van investeerders
 
 ### FONDSEN (AFVAL + ONTMANTELING)
+
+Juridisch afgescheiden Gefinancierd via:
+* cashflows
+* verplichte bijdragen
+
+👉 Dit is essentieel voor regulatoren
