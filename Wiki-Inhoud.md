@@ -1,7 +1,7 @@
 
 
 
-[NuMaFi: Nucleair Mankala Energie Financieringsmodel ]()
+[NuMaFi: Nucleair Mankala Energie Financieringsmodel ](https://github.com/jhoninck/NuMaFi/wiki/NuFiMa:-Nucleair-Mankala-Energie-Financieringsmodel)
 
 Welke centrales 
 
