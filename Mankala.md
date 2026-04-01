@@ -42,3 +42,17 @@ Met een klein beetje contractuele creativiteit kan hetzelfde bekomen worden.
 👉 Dus: geen fysieke levering gekoppeld aan aandeel
 
 maar: contractuele rechten (PPA / CfD-achtig)
+
+## STRUCTUUR (OPGEDEELD IN LAGEN)
+
+### PROJECTVENNOOTSCHAP (SPV)
+
+    * Bouwt en exploiteert de centrale
+
+    * Verkoopt elektriciteit op de markt
+
+    * Heeft vergunningen
+
+👉 Standaard projectfinanciering → juridisch veilig
+
+### ENERGIECONTRACT-LAAG (CRUCIAAL)
