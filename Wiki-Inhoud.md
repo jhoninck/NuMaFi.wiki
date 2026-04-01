@@ -26,7 +26,7 @@ Grafisch overzicht:
 
 [Inkomstenstromen.](https://github.com/jhoninck/NuMaFi/wiki/Inkomstenstromen) 
 
-Samenvatting. 
+[Samenvatting.](https://github.com/jhoninck/NuMaFi/wiki/Samenvatting)
 
 Besluit.
 
