@@ -14,7 +14,7 @@ Grafisch overzicht:
 
 [Kernmiddelen.](https://github.com/jhoninck/NuMaFi/wiki/Kernmiddelen.) 
 
-Kostenstructuur. 
+[Kostenstructuur.](https://github.com/jhoninck/NuMaFi/wiki/Kostenstructuur.) 
 
 Kernactiviteiten. 
 
