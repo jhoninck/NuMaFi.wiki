@@ -30,4 +30,4 @@ Grafisch overzicht:
 
 [Besluit.](https://github.com/jhoninck/NuMaFi/wiki/Besluit)
 
-Executive summary. 
+[Executive summary.](https://github.com/jhoninck/NuMaFi/wiki/Executive-summary)
