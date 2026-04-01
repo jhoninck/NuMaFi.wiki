@@ -57,12 +57,10 @@ maar: contractuele rechten (PPA / CfD-achtig)
 
 ### ENERGIECONTRACT-LAAG (CRUCIAAL)
 * Gebruik:
-**PPA (Power Purchase Agreement) of:
-**CfD (Contract for Difference)
+* PPA (Power Purchase Agreement) of:
+* CfD (Contract for Difference)
 
 👉 Werking:
-
 Investeerder krijgt:
-recht op prijsverschil
-Niet:
-fysieke stroom
+* recht op prijsverschil
+* Niet: fysieke stroom
