@@ -22,7 +22,7 @@ Grafisch overzicht:
 
 Klantrelaties. 
 
-Klantsegmenten. 
+[Klantsegmenten.](https://github.com/jhoninck/NuMaFi/wiki/Klantsegmenten.)
 
 Inkomstenstromen. 
 
