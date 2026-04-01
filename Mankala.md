@@ -64,3 +64,11 @@ maar: contractuele rechten (PPA / CfD-achtig)
 Investeerder krijgt:
 * recht op prijsverschil
 * Niet: fysieke stroom
+
+### INVESTERINGSVEHIKEL
+
+### BANKEN (MARKET MAKING)
+
+### SETTLEMENT ENTITY
+
+### FONDSEN (AFVAL + ONTMANTELING)
