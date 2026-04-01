@@ -36,6 +36,9 @@ Met een klein beetje contractuele creativiteit kan hetzelfde bekomen worden.
 ## Kernidee
 
 ❌ NIET: “Aandeelhouder krijgt elektriciteit aan kostprijs”
+
 ✅ WEL: “Investeerder krijgt economisch voordeel gekoppeld aan energieprijzen via contracten”
 
+👉 Dus: geen fysieke levering gekoppeld aan aandeel
 
+maar: contractuele rechten (PPA / CfD-achtig)
