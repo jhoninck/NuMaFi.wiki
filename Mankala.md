@@ -100,6 +100,7 @@ Juridisch afgescheiden Gefinancierd via:
 
 ## Geen conflict met vennootschapsrecht
 👉 Geen: “voordeel aan aandeelhouder”
+
 👉 Wel: contractuele vergoeding
 ## Geen energieleverancier probleem
 * Investeerder: koopt GEEN elektriciteit
