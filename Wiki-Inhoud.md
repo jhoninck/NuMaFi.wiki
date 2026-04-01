@@ -6,13 +6,7 @@
 [Welke centrales ](https://github.com/jhoninck/NuMaFi/wiki/Welke-centrales)
 
 
-Mankala:
-
-Wat is Mankala financiering ?
-
-Mankala in Finland ? 
-
-Mankala in het Nucleaire Finland ? 
+[Mankala:](https://github.com/jhoninck/NuMaFi/wiki/Mankala)
 
 Grafisch overzicht: 
 
