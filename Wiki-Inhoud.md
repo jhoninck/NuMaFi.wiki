@@ -12,7 +12,7 @@ Grafisch overzicht:
 
 [Kernpartners](https://github.com/jhoninck/NuMaFi/wiki/Kernpartners)
 
-Kernmiddelen. 
+[Kernmiddelen.](https://github.com/jhoninck/NuMaFi/wiki/Kernmiddelen.) 
 
 Kostenstructuur. 
 
