@@ -18,7 +18,7 @@ Grafisch overzicht:
 
 [Kernactiviteiten.](https://github.com/jhoninck/NuMaFi/wiki/Kernactiviteiten.) 
 
-Waardepositie 
+[Waardepositie](https://github.com/jhoninck/NuMaFi/wiki/Waardepositie) 
 
 Klantrelaties. 
 
