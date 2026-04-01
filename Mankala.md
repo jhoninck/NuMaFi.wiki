@@ -27,3 +27,20 @@ mogelijk om de extreem hoge investeringskosten van nucleaire projecten te spreid
 tegelijkertijd langdurige energiezekerheid te garanderen.
 Het model ondersteunt daarmee niet alleen economische efficiëntie, maar ook strategische
 energieonafhankelijkheid en stabiliteit binnen de Finse energievoorziening.
+
+# Mankala in een Benelux context
+
+In Finland bestaat er een speciale "Mankala bedrijf", jammer genoeg bestaat dit niet in een Benelux context. 
+Met een klein beetje contractuele creativiteit kan hetzelfde bekomen worden.
+
+## Kernidee
+
+❌ NIET:
+
+“Aandeelhouder krijgt elektriciteit aan kostprijs”
+
+✅ WEL:
+
+“Investeerder krijgt economisch voordeel gekoppeld aan energieprijzen via contracten”
+
+
