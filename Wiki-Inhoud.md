@@ -20,7 +20,7 @@ Grafisch overzicht:
 
 [Waardepositie](https://github.com/jhoninck/NuMaFi/wiki/Waardepositie) 
 
-Klantrelaties. 
+[Klantrelaties.](https://github.com/jhoninck/NuMaFi/wiki/Klantrelaties)
 
 [Klantsegmenten.](https://github.com/jhoninck/NuMaFi/wiki/Klantsegmenten.)
 
