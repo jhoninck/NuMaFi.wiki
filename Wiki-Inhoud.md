@@ -16,7 +16,7 @@ Grafisch overzicht:
 
 [Kostenstructuur.](https://github.com/jhoninck/NuMaFi/wiki/Kostenstructuur.) 
 
-Kernactiviteiten. 
+[Kernactiviteiten.](https://github.com/jhoninck/NuMaFi/wiki/Kernactiviteiten.) 
 
 Waardepositie 
 
