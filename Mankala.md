@@ -101,6 +101,9 @@ Juridisch afgescheiden Gefinancierd via:
 ## Geen conflict met vennootschapsrecht
 ## Geen energieleverancier probleem
 ## Compatibel met BE + NL
+* PPA/CfD structuren bestaan al
+* Projectfinanciering standaard
+* Coöperaties toegestaan
 ## GSMA/AFM compliancy mogelijk
 * prospectus
 * gereguleerde product
