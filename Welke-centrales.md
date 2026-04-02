@@ -38,3 +38,5 @@ De markt voor Small Modular Reactors (SMR’s) wordt vandaag gedomineerd door ee
 **GE Hitachi Nuclear Energy** ontwikkelt de BWRX-300, een relatief eenvoudige en kostenefficiënte reactor gebaseerd op bestaande technologie, met focus op snelle implementatie en passieve veiligheidssystemen .
 
 **Holtec International** positioneert zich met de SMR-160 als een geïntegreerde oplossing die naast energieproductie ook inzet op opslag van kernafval en ontmanteling, wat aansluit bij lifecycle-financiering
+
+Er bestaan diverse andere initiatieven, maar de fase van onderzoek en ontwikkeling vormt een belangrijke hindernis binnen het kritische pad richting vergunningverlening.
